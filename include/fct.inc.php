@@ -123,7 +123,7 @@ function envoimail($code,$mel){
 			$mail->Host = 'smtp.gmail.com';
 			$mail->SMTPAuth = true;
 			$mail->Username = 'sanji6n6@gmail.com';
-			$mail->Password = 'xetx irng aggc ziow';
+			$mail->Password = '';
 			$mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
 			$mail->Port = 587;
 			
